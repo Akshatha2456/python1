@@ -1,0 +1,15 @@
+str1="Funwith"
+
+print(str1[0:1])
+print(str1[0:2])
+print(str1[0:3])
+print(str1[0:4])
+print(str1[0:5])
+print(str1[0:6])
+print(str1[0:7])
+print(str1[0:6])
+print(str1[0:5])
+print(str1[0:4])
+print(str1[0:3])
+print(str1[0:2])
+print(str1[0:1])
